@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-26T10:17:40Z",
+  "generated_utc": "2026-12-26T11:14:29Z",
   "generated_by": "AETherealm make_r2_upload.py",
   "files": [
     {
@@ -25,7 +25,7 @@
     {
       "name": "classicube.aether",
       "size": 1423360,
-      "sha256": "cd47e1e511eeb0971027aabb0b29eaffd33475003fe654dabc3e9ac07f63b517"
+      "sha256": "fa7a94ebb0e105eeda10d2a6fb24cb88dbb2e8eaad20f77a474763c088d4f7e3"
     },
     {
       "name": "com.mozilla.firefox.aether",
@@ -40,7 +40,7 @@
     {
       "name": "doom.aether",
       "size": 33945600,
-      "sha256": "bc3675fc62dec644f84c1d0f439ec1e94d34d76e55687a861839035b7cac8d80"
+      "sha256": "bc03bf2248dd93d4b455c0ee1823cd0f769d5660d230f419a9f9290ab70597c0"
     },
     {
       "name": "freedoom1.wad",
@@ -79,13 +79,13 @@
     },
     {
       "name": "pak0.pak",
-      "size": 19542,
-      "sha256": "6aec7cfde1526c02a3e719ed3d1430e9b0895ac11c70cf3347d44f1de5d76be2"
+      "size": 18689235,
+      "sha256": "35a9c55e5e5a284a159ad2a62e0e8def23d829561fe2f54eb402dbc0a9a946af"
     },
     {
       "name": "quake.aether",
-      "size": 143360,
-      "sha256": "e8c359b2792b8b1ea70e4daa402203ad1b222d9d7d9222b5e641fc3abdd2e368"
+      "size": 21872640,
+      "sha256": "0a530e0c65cd1c5ca1b220cb8a7f2be4c21fdbd24c9eede7ebd26763fa5cb4ba"
     },
     {
       "name": "realmwm.aether",
@@ -127,12 +127,12 @@
     "doom.aether": {
       "name": "doom.aether",
       "size": 33945600,
-      "sha256": "bc3675fc62dec644f84c1d0f439ec1e94d34d76e55687a861839035b7cac8d80"
+      "sha256": "bc03bf2248dd93d4b455c0ee1823cd0f769d5660d230f419a9f9290ab70597c0"
     },
     "quake.aether": {
       "name": "quake.aether",
-      "size": 143360,
-      "sha256": "e8c359b2792b8b1ea70e4daa402203ad1b222d9d7d9222b5e641fc3abdd2e368"
+      "size": 21872640,
+      "sha256": "0a530e0c65cd1c5ca1b220cb8a7f2be4c21fdbd24c9eede7ebd26763fa5cb4ba"
     },
     "tinygl-gltri.aether": {
       "name": "tinygl-gltri.aether",
@@ -142,7 +142,7 @@
     "classicube.aether": {
       "name": "classicube.aether",
       "size": 1423360,
-      "sha256": "cd47e1e511eeb0971027aabb0b29eaffd33475003fe654dabc3e9ac07f63b517"
+      "sha256": "fa7a94ebb0e105eeda10d2a6fb24cb88dbb2e8eaad20f77a474763c088d4f7e3"
     }
   },
   "samples": {
