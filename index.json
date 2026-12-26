@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-26T09:25:56Z",
+  "generated_utc": "2026-12-26T10:17:40Z",
   "generated_by": "AETherealm make_r2_upload.py",
   "files": [
     {
@@ -10,17 +10,22 @@
     {
       "name": "aetherealm-apk-runner.aether",
       "size": 10240,
-      "sha256": "6d0eb2b812fb779ebdf64d011916e7afebe459515f06db217658fcde7a01fcbf"
+      "sha256": "f20cb06175b5d1c0964361fece3363d918728d406e07a791954279c19be3e110"
     },
     {
       "name": "aetherealm-executables-runner.aether",
-      "size": 30720,
-      "sha256": "07c697a8386603f360b9ba8d6077e66d550a8d6af206c3759f07b18aae6c2442"
+      "size": 81920,
+      "sha256": "ef14a22f977022c87db046ec5a6db0958c302b08e7b79ea6357bea32ed3021a0"
     },
     {
       "name": "calc.aether",
       "size": 10240,
       "sha256": "9addd734c2eb932642a48bc1d81239f2476578852203b09975e076389b940828"
+    },
+    {
+      "name": "classicube.aether",
+      "size": 1423360,
+      "sha256": "cd47e1e511eeb0971027aabb0b29eaffd33475003fe654dabc3e9ac07f63b517"
     },
     {
       "name": "com.mozilla.firefox.aether",
@@ -30,12 +35,12 @@
     {
       "name": "demo.apk",
       "size": 5030,
-      "sha256": "8654e4db656bf1caa55e8ac045e98cfd5131a00ee692accb65c113df8b9c1341"
+      "sha256": "f729479df58851087c24d1cb4be1951061f39e998d9244c7162ec735be766047"
     },
     {
       "name": "doom.aether",
       "size": 33945600,
-      "sha256": "b0143c6c71a4c8a6bbd3f5442c63b24159500aaa8f75fba0896703b8884c1e16"
+      "sha256": "bc3675fc62dec644f84c1d0f439ec1e94d34d76e55687a861839035b7cac8d80"
     },
     {
       "name": "freedoom1.wad",
@@ -43,14 +48,29 @@
       "sha256": "7323bcc168c5a45ff10749b339960e98314740a734c30d4b9f3337001f9e703d"
     },
     {
+      "name": "hello-cli.AppImage",
+      "size": 21136,
+      "sha256": "515bd12fa29df5ec740efab457922f03818b80e5b39669c885844226485f9d31"
+    },
+    {
+      "name": "hello-gui.AppImage",
+      "size": 21192,
+      "sha256": "c07fc44c0b3061c73efc7cb3f4d166aeba563f8338f5779e113b456f00235be3"
+    },
+    {
+      "name": "hello-win32.exe",
+      "size": 3072,
+      "sha256": "347d5e0595395eba7c0d395272d3630028ff52cd12bc3942cea53c7284e7655c"
+    },
+    {
       "name": "hello.AppImage",
       "size": 21136,
-      "sha256": "870aaed08cae90e0ad6ef4581b6ad567eae83e3f98202c308659a90edfb0a23c"
+      "sha256": "515bd12fa29df5ec740efab457922f03818b80e5b39669c885844226485f9d31"
     },
     {
       "name": "hello.exe",
       "size": 3072,
-      "sha256": "0eaea07da030c7888c4e2e413786f137f3dff36e5f6607b9b6f81bff8fd26c97"
+      "sha256": "a73cde62fe51ed8f6441d6f5036621965de41626790888f88ad9be885435bf6d"
     },
     {
       "name": "org.netsurf.browser.aether",
@@ -58,9 +78,24 @@
       "sha256": "8b0e0a403f4e9f6c658ea590104cb1b3c1317607001a8ab2f846628b4eb58d55"
     },
     {
+      "name": "pak0.pak",
+      "size": 19542,
+      "sha256": "6aec7cfde1526c02a3e719ed3d1430e9b0895ac11c70cf3347d44f1de5d76be2"
+    },
+    {
+      "name": "quake.aether",
+      "size": 143360,
+      "sha256": "e8c359b2792b8b1ea70e4daa402203ad1b222d9d7d9222b5e641fc3abdd2e368"
+    },
+    {
       "name": "realmwm.aether",
       "size": 6789120,
       "sha256": "0528df455b57f89183384b36c424c5500560fafde647de448970ea172229b741"
+    },
+    {
+      "name": "tinygl-gltri.aether",
+      "size": 1423360,
+      "sha256": "0ab79dfa42b9670ac6a49555f3be235831747c5defbe9c6cffc32f52a17cc7bf"
     }
   ],
   "packages": {
@@ -71,13 +106,13 @@
     },
     "aetherealm-executables-runner.aether": {
       "name": "aetherealm-executables-runner.aether",
-      "size": 30720,
-      "sha256": "07c697a8386603f360b9ba8d6077e66d550a8d6af206c3759f07b18aae6c2442"
+      "size": 81920,
+      "sha256": "ef14a22f977022c87db046ec5a6db0958c302b08e7b79ea6357bea32ed3021a0"
     },
     "aetherealm-apk-runner.aether": {
       "name": "aetherealm-apk-runner.aether",
       "size": 10240,
-      "sha256": "6d0eb2b812fb779ebdf64d011916e7afebe459515f06db217658fcde7a01fcbf"
+      "sha256": "f20cb06175b5d1c0964361fece3363d918728d406e07a791954279c19be3e110"
     },
     "aether-toolchain.aether": {
       "name": "aether-toolchain.aether",
@@ -92,24 +127,54 @@
     "doom.aether": {
       "name": "doom.aether",
       "size": 33945600,
-      "sha256": "b0143c6c71a4c8a6bbd3f5442c63b24159500aaa8f75fba0896703b8884c1e16"
+      "sha256": "bc3675fc62dec644f84c1d0f439ec1e94d34d76e55687a861839035b7cac8d80"
+    },
+    "quake.aether": {
+      "name": "quake.aether",
+      "size": 143360,
+      "sha256": "e8c359b2792b8b1ea70e4daa402203ad1b222d9d7d9222b5e641fc3abdd2e368"
+    },
+    "tinygl-gltri.aether": {
+      "name": "tinygl-gltri.aether",
+      "size": 1423360,
+      "sha256": "0ab79dfa42b9670ac6a49555f3be235831747c5defbe9c6cffc32f52a17cc7bf"
+    },
+    "classicube.aether": {
+      "name": "classicube.aether",
+      "size": 1423360,
+      "sha256": "cd47e1e511eeb0971027aabb0b29eaffd33475003fe654dabc3e9ac07f63b517"
     }
   },
   "samples": {
     "hello.exe": {
       "name": "hello.exe",
       "size": 3072,
-      "sha256": "0eaea07da030c7888c4e2e413786f137f3dff36e5f6607b9b6f81bff8fd26c97"
+      "sha256": "a73cde62fe51ed8f6441d6f5036621965de41626790888f88ad9be885435bf6d"
     },
     "hello.AppImage": {
       "name": "hello.AppImage",
       "size": 21136,
-      "sha256": "870aaed08cae90e0ad6ef4581b6ad567eae83e3f98202c308659a90edfb0a23c"
+      "sha256": "515bd12fa29df5ec740efab457922f03818b80e5b39669c885844226485f9d31"
+    },
+    "hello-cli.AppImage": {
+      "name": "hello-cli.AppImage",
+      "size": 21136,
+      "sha256": "515bd12fa29df5ec740efab457922f03818b80e5b39669c885844226485f9d31"
+    },
+    "hello-gui.AppImage": {
+      "name": "hello-gui.AppImage",
+      "size": 21192,
+      "sha256": "c07fc44c0b3061c73efc7cb3f4d166aeba563f8338f5779e113b456f00235be3"
+    },
+    "hello-win32.exe": {
+      "name": "hello-win32.exe",
+      "size": 3072,
+      "sha256": "347d5e0595395eba7c0d395272d3630028ff52cd12bc3942cea53c7284e7655c"
     },
     "demo.apk": {
       "name": "demo.apk",
       "size": 5030,
-      "sha256": "8654e4db656bf1caa55e8ac045e98cfd5131a00ee692accb65c113df8b9c1341"
+      "sha256": "f729479df58851087c24d1cb4be1951061f39e998d9244c7162ec735be766047"
     }
   },
   "aliases": {
