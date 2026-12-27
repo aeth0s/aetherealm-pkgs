@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-26T11:14:29Z",
+  "generated_utc": "2026-12-27T08:02:18Z",
   "generated_by": "AETherealm make_r2_upload.py",
   "files": [
     {
@@ -24,8 +24,8 @@
     },
     {
       "name": "classicube.aether",
-      "size": 1423360,
-      "sha256": "fa7a94ebb0e105eeda10d2a6fb24cb88dbb2e8eaad20f77a474763c088d4f7e3"
+      "size": 1515520,
+      "sha256": "bc97adaab4afec73c5b1720ae10f351ffe61a534339ae136fb72ad58f221e56d"
     },
     {
       "name": "com.mozilla.firefox.aether",
@@ -40,7 +40,7 @@
     {
       "name": "doom.aether",
       "size": 33945600,
-      "sha256": "bc03bf2248dd93d4b455c0ee1823cd0f769d5660d230f419a9f9290ab70597c0"
+      "sha256": "781dd81f3bc1c99bc6413a3975f2d7cf5706809342212e2c54919efa3a4c4833"
     },
     {
       "name": "freedoom1.wad",
@@ -85,7 +85,7 @@
     {
       "name": "quake.aether",
       "size": 21872640,
-      "sha256": "0a530e0c65cd1c5ca1b220cb8a7f2be4c21fdbd24c9eede7ebd26763fa5cb4ba"
+      "sha256": "63f0c631b993b7c2c972d4390645db9f0137b51bd20331e84a019ff5ef4e5115"
     },
     {
       "name": "realmwm.aether",
@@ -95,7 +95,7 @@
     {
       "name": "tinygl-gltri.aether",
       "size": 1423360,
-      "sha256": "0ab79dfa42b9670ac6a49555f3be235831747c5defbe9c6cffc32f52a17cc7bf"
+      "sha256": "7899e254455c3259a1162ce11e1755f03c51b85060f29eb83d35f9d521bd8dd8"
     }
   ],
   "packages": {
@@ -127,22 +127,22 @@
     "doom.aether": {
       "name": "doom.aether",
       "size": 33945600,
-      "sha256": "bc03bf2248dd93d4b455c0ee1823cd0f769d5660d230f419a9f9290ab70597c0"
+      "sha256": "781dd81f3bc1c99bc6413a3975f2d7cf5706809342212e2c54919efa3a4c4833"
     },
     "quake.aether": {
       "name": "quake.aether",
       "size": 21872640,
-      "sha256": "0a530e0c65cd1c5ca1b220cb8a7f2be4c21fdbd24c9eede7ebd26763fa5cb4ba"
+      "sha256": "63f0c631b993b7c2c972d4390645db9f0137b51bd20331e84a019ff5ef4e5115"
     },
     "tinygl-gltri.aether": {
       "name": "tinygl-gltri.aether",
       "size": 1423360,
-      "sha256": "0ab79dfa42b9670ac6a49555f3be235831747c5defbe9c6cffc32f52a17cc7bf"
+      "sha256": "7899e254455c3259a1162ce11e1755f03c51b85060f29eb83d35f9d521bd8dd8"
     },
     "classicube.aether": {
       "name": "classicube.aether",
-      "size": 1423360,
-      "sha256": "fa7a94ebb0e105eeda10d2a6fb24cb88dbb2e8eaad20f77a474763c088d4f7e3"
+      "size": 1515520,
+      "sha256": "bc97adaab4afec73c5b1720ae10f351ffe61a534339ae136fb72ad58f221e56d"
     }
   },
   "samples": {
